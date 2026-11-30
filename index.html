@@ -146,13 +146,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 @media(max-width:980px){.mb{display:flex}}
 @media(min-width:981px){.mm{display:none!important}}
 @media(max-width:420px){.nav .wrap{gap:12px}.nav .btn{padding:10px 14px;font-size:13px}}
+.af{display:grid;gap:18px;max-width:720px;padding:30px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.af .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.af label{display:grid;gap:8px;font-weight:600;font-size:15px}.af .opt{font-weight:400;color:var(--mu)}
+.af input[type=text],.af input[type=email],.af textarea{font:400 16px Outfit,sans-serif;color:var(--text);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px;width:100%}
+.af textarea{min-height:130px;resize:vertical}.af input:focus,.af textarea:focus{outline:none;border-color:rgba(198,255,61,.6)}
+.af fieldset{border:0;padding:0;margin:0}.af legend{font-weight:600;font-size:15px;margin-bottom:8px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg input{position:absolute;opacity:0;pointer-events:none}.seg label{display:block;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card2);cursor:pointer;font-weight:600;font-size:14px}
+.seg input:checked+label{background:var(--lime);color:#0a0c06;border-color:transparent}.seg input:focus-visible+label{outline:2px solid var(--lime);outline-offset:3px}
+.af .chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:14.5px;color:var(--t2)}.af .chk input{width:20px;height:20px;margin-top:2px;accent-color:#c6ff3d;flex:none}.af .chk a{color:var(--lime);text-decoration:underline}
+.af .hp{position:absolute;left:-9999px}
+.af .msg{padding:12px 14px;border-radius:12px;background:rgba(255,107,107,.12);border:1px solid rgba(255,107,107,.4);color:#ffb3b3;font-size:14.5px}
+.af .btn{justify-self:start;border:0;cursor:pointer;font:700 16px Outfit,sans-serif}.af .btn:disabled{opacity:.6;cursor:wait}
+.done{max-width:720px;padding:40px 30px;border-radius:24px;background:var(--card);border:1px solid rgba(198,255,61,.4);text-align:center}.done .tick{width:60px;height:60px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:#0a0c06;font:900 28px Outfit}.done h3{font-size:26px}.done p{color:var(--t2);margin-top:8px}
+@media(max-width:640px){.af{padding:22px}.af .two{grid-template-columns:1fr}}
 </style></head><body id="top">
 
 <header class="nav"><div class="wrap">
 <a class="lg" href="#top"><svg viewBox="0 0 44 28"><circle cx="14" cy="14" r="12" fill="none" stroke="#f2f4f0" stroke-width="3"/><circle cx="30" cy="14" r="12" fill="none" stroke="#c6ff3d" stroke-width="3"/><path d="M22 4.6a12 12 0 0 1 0 18.8a12 12 0 0 1 0-18.8z" fill="#c6ff3d"/></svg>SYNC</a>
-<nav><a href="#ways">Ways in</a><a href="#proof">Proof</a><a href="#duo">The duo</a><a href="#fit">Is it for you</a><a href="#faq">FAQ</a></nav><span class="sp"></span>
+<nav><a href="#ways">Ways in</a><a href="#proof">Proof</a><a href="#duo">The duo</a><a href="#fit">Is it for you</a><a href="#faq">FAQ</a><a href="#apply">Apply</a></nav><span class="sp"></span>
 <a class="btn p" href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener">Join free →</a><button class="mb" id="mb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><i></i><i></i><i></i></button></div>
-<div class="mm" id="mm" hidden><a href="#ways">Ways in</a><a href="#proof">Proof</a><a href="#duo">The duo</a><a href="#fit">Is it for you</a><a href="#faq">FAQ</a><a href="https://elev8trading.app/#apply" target="_blank" rel="noopener">Apply for mentorship</a></div></header>
+<div class="mm" id="mm" hidden><a href="#ways">Ways in</a><a href="#proof">Proof</a><a href="#duo">The duo</a><a href="#fit">Is it for you</a><a href="#faq">FAQ</a><a href="#apply">Apply for mentorship</a></div></header>
 
 <section class="hero"><div class="wrap">
 <div class="hg simple"><div>
@@ -178,7 +192,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <div class="w"><span class="k">Follow along</span><h3>Live sessions</h3><div class="pr2">Members<small>LAUNCHING SOON</small></div><p>Trade alongside Kacper and our partner trader, live, on the chart.</p>
 <ul><li>Live calls a few times a week</li><li>Entry, stop and target called live</li><li>Recordings to rewatch</li></ul><a class="btn" href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener">Get notified in the Discord →</a></div>
 <div class="w hi"><span class="k">Closest · fewest places</span><h3>1-1 mentorship</h3><div class="pr2">Apply<small>LIMITED PLACES</small></div><p>Built around your account, your charts and the mistakes you're actually making.</p>
-<ul><li>One to one with Kacper</li><li>Your own trades reviewed</li><li>A plan you can follow</li></ul><a class="btn p" href="https://elev8trading.app/#apply" target="_blank" rel="noopener">Apply now →</a></div>
+<ul><li>One to one with Kacper</li><li>Your own trades reviewed</li><li>A plan you can follow</li></ul><a class="btn p" href="#apply">Apply now →</a></div>
 <div class="w"><span class="k">Track it</span><h3>The ELEV8 Journal</h3><div class="pr2">7-day trial<small>NO CARD</small></div><p>Log every trade and see what's actually working.</p>
 <ul><li>Stats, calendar and equity curve</li><li>A written review every week</li><li>Export your trades any time</li></ul><a class="btn" href="https://elev8tradingjournal.com/?signup" target="_blank" rel="noopener">Start now →</a></div>
 </div></div></div></section>
@@ -222,8 +236,29 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <h3>What are you here for?</h3><p>Pick the one that fits and we'll send you to the right place.</p>
 <a class="op" href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener"><i></i><div>Just getting started<small>Join the free Discord and follow the ideas.</small></div></a>
 <a class="op" href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener"><i></i><div>I trade, but I'm not consistent<small>Live sessions and the journal. <em>Launching soon.</em></small></div></a>
-<a class="op" href="https://elev8trading.app/#apply" target="_blank" rel="noopener"><i></i><div>I want someone to look at my trading<small>1-1 mentorship. <em>Limited places.</em></small></div></a></div>
+<a class="op" href="#apply"><i></i><div>I want someone to look at my trading<small>1-1 mentorship. <em>Limited places.</em></small></div></a></div>
 </div></section>
+
+<section class="sec" id="apply"><div class="wrap"><span class="lab">Apply</span><div>
+<div class="hd"><h2>Apply for<br><span class="l">mentorship.</span></h2><p>3 months of 1-to-1 coaching, limited places. Tell us where you are and we'll reply by email within a few days.</p></div>
+<form class="af" id="applyForm" novalidate>
+<div class="two"><label>Name<input type="text" name="name" maxlength="80" autocomplete="name" required></label>
+<label>Email<input type="email" name="email" maxlength="200" autocomplete="email" required></label></div>
+<label>Instagram or Discord <span class="opt">(optional)</span><input type="text" name="handle" maxlength="80" placeholder="@username"></label>
+<fieldset><legend>Your level</legend><div class="seg">
+<input type="radio" name="level" id="lv1" value="beginner" required><label for="lv1">Beginner</label>
+<input type="radio" name="level" id="lv2" value="intermediate"><label for="lv2">Intermediate</label>
+<input type="radio" name="level" id="lv3" value="advanced"><label for="lv3">Advanced</label></div></fieldset>
+<label>What do you want to get out of mentorship?<textarea name="goals" maxlength="1500" required placeholder="Where you are now, what you trade, and what you'd like help with."></textarea></label>
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<label class="chk"><input type="checkbox" name="age" required><span>I'm 18 or over.</span></label>
+<label class="chk"><input type="checkbox" name="consent" required><span>I agree that SYNC can store my application and contact me about it, as set out in the <a href="privacy.html">privacy notice</a>.</span></label>
+<div class="msg" id="applyErr" role="alert" hidden></div>
+<button class="btn p" type="submit" id="applyBtn">Send application</button>
+</form>
+<div class="done" id="applyDone" hidden tabindex="-1"><div class="tick">✓</div><h3>Application sent</h3><p>Thanks! We'll read it and get back to you by email. In the meantime, come and say hello in the free Discord.</p>
+<a class="btn" href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener" style="margin-top:20px">Join the free Discord →</a></div>
+</div></div></section>
 
 <section class="sec" id="faq"><div class="wrap"><span class="lab">Questions</span><div>
 <h2 style="margin-bottom:34px">Before you join</h2>
@@ -237,10 +272,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <div class="cta"><div class="wrap"><span class="lab" style="display:inline-block">Start now</span>
 <h2 style="margin-top:16px">Join<br><span class="l">SYNC.</span></h2>
 <p class="lead" style="margin:20px auto 0">Free to join. Ideas posted before the move.</p>
-<div class="ctas"><a class="btn p" href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener">Join the free Discord →</a><a class="btn" href="https://elev8trading.app/#apply" target="_blank" rel="noopener">Apply for mentorship</a></div></div></div>
+<div class="ctas"><a class="btn p" href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener">Join the free Discord →</a><a class="btn" href="#apply">Apply for mentorship</a></div></div></div>
 
 <footer><div class="wrap"><div class="r"><a class="lg" href="#top" style="font-size:18px"><svg viewBox="0 0 44 28"><circle cx="14" cy="14" r="12" fill="none" stroke="#f2f4f0" stroke-width="3"/><circle cx="30" cy="14" r="12" fill="none" stroke="#c6ff3d" stroke-width="3"/><path d="M22 4.6a12 12 0 0 1 0 18.8a12 12 0 0 1 0-18.8z" fill="#c6ff3d"/></svg>SYNC</a>
-<div><a href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener">Discord</a><a href="https://www.instagram.com/elev8trading_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@elev8_trading" target="_blank" rel="noopener">TikTok</a><a href="https://elev8trading.app/privacy/">Privacy</a><a href="https://elev8trading.app/terms/">Terms</a></div></div>
+<div><a href="https://discord.gg/zEbYYFdXj8" target="_blank" rel="noopener">Discord</a><a href="https://www.instagram.com/elev8trading_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@elev8_trading" target="_blank" rel="noopener">TikTok</a><a href="privacy.html">Privacy</a><a href="https://elev8trading.app/terms/">Terms</a></div></div>
 <div class="legal"><p><b>Risk warning.</b> Trading forex, gold and indices on leverage carries a high risk of loss, and you can lose more than you deposit. Only trade with money you can afford to lose. 18+.</p>
 <p><b>Education only.</b> Nothing on this site is financial advice or a recommendation to trade. We don't manage money.</p>
 <p><b>Results.</b> Figures shown are based on trades posted in the Discord, taken as called. Past results don't guarantee future results.</p>
@@ -252,5 +287,33 @@ function set(o){m.hidden=!o;b.setAttribute('aria-expanded',o);b.setAttribute('ar
 b.addEventListener('click',function(){set(m.hidden)});
 m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
+</script>
+<script>
+(function(){
+var SUPABASE_URL="https://jkxcoebilwcqeeziqhwn.supabase.co", SUPABASE_KEY="sb_publishable_K_X-lBQ1wsN86Bo4Ip8-Sg_OPIsLES6"; // public key: can only add applications
+var form=document.getElementById("applyForm"); if(!form) return;
+var err=document.getElementById("applyErr"), btn=document.getElementById("applyBtn");
+function show(m){err.textContent=m;err.hidden=!m}
+form.addEventListener("submit",async function(e){
+  e.preventDefault(); show("");
+  var f=new FormData(form); if(f.get("website")) return;
+  var v=function(k){return String(f.get(k)||"").trim()};
+  var row={name:v("name"),email:v("email"),handle:v("handle")||null,level:v("level"),goals:v("goals"),age_confirmed:f.get("age")==="on",consent:f.get("consent")==="on"};
+  if(!row.name) return show("Please add your name.");
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(row.email)) return show("Please check your email address.");
+  if(!row.level) return show("Please pick your level.");
+  if(!row.goals) return show("Please tell us what you want to get out of mentorship.");
+  if(!row.age_confirmed) return show("Mentorship is for people aged 18 and over.");
+  if(!row.consent) return show("Please agree to the privacy notice so we can store your application.");
+  btn.disabled=true; btn.textContent="Sending…";
+  try{
+    var r=await fetch(SUPABASE_URL+"/rest/v1/sync_applications",{method:"POST",headers:{"Content-Type":"application/json",apikey:SUPABASE_KEY,Prefer:"return=minimal"},body:JSON.stringify(row)});
+    if(!r.ok){var t=await r.text();
+      if(/already applied/i.test(t)) throw new Error("You've already sent an application with this email in the last day. We'll be in touch soon.");
+      if(/too many/i.test(t)) throw new Error("We're getting a lot of applications right now. Please try again in an hour, or message us in the Discord.");
+      throw new Error("Something went wrong sending your application. Please try again, or message us in the Discord.");}
+    form.hidden=true; var d=document.getElementById("applyDone"); d.hidden=false; d.focus();
+  }catch(x){show(x.message&&!/fetch/i.test(x.message)?x.message:"Couldn't connect. Check your internet and try again.");btn.disabled=false;btn.textContent="Send application";}
+});})();
 </script>
 </body></html>
